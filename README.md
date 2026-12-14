@@ -1,5 +1,8 @@
 # Monolithic Phase / Vorticity Lab
 
+[Complete research network](https://github.com/enuminous/Observatory/blob/main/RESEARCH_NETWORK.md) · [Observe Unity Observatory](https://enuminous.github.io/Observatory/)
+
+
 **PVL-001 · v0.1.0 · 30 October 2026**  
 Matthew Chenoweth Wright · Monolithic LLC / eNuminous
 
